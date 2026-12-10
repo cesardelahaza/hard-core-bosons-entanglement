@@ -1,2 +1,1 @@
-# hard-core-bosons-entanglement
-Bachelor's thesis (Physics, UNED, 2025): entanglement geometry in hard-core boson systems on graphs.
+En el capítulo 2 del archivo TFG_Cesar.pdf se encuentran los pasos seguidos para poder reproducir ejemplos.
